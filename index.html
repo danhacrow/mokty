@@ -1,0 +1,202 @@
+<p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;**** lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&nbsp; &lt;meta charset=&quot;UTF-8&quot; /&gt;</p>
+<p>&nbsp; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;</p>
+<p>&nbsp; &lt;title&gt;موكتي ❤️ قصة حبنا&lt;/title&gt;</p>
+<p>&nbsp; &lt;style&gt;</p>
+<p>&nbsp; &nbsp; body {</p>
+<p>&nbsp; &nbsp; &nbsp; margin: 0;</p>
+<p>&nbsp; &nbsp; &nbsp; font-family: &apos;Cairo&apos;, sans-serif;</p>
+<p>&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, #ff758c, #ff7eb3);</p>
+<p>&nbsp; &nbsp; &nbsp; color: #fff;</p>
+<p>&nbsp; &nbsp; &nbsp; text-align: center;</p>
+<p>&nbsp; &nbsp; &nbsp; overflow-x: hidden;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; header { padding: 80px 20px; }</p>
+<p>&nbsp; &nbsp; header h1 { font-size: 3rem; margin-bottom: 10px; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; section {</p>
+<p>&nbsp; &nbsp; &nbsp; padding: 6*** 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.15);</p>
+<p>&nbsp; &nbsp; &nbsp; margin: 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; border-radius: 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; backdrop-filter: blur(5px);</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; .gallery {</p>
+<p>&nbsp; &nbsp; &nbsp; display:grid;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; gap:15px;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; .gallery img { width:100%; border-radius:15px; transition: transform 0.3s; }</p>
+<p>&nbsp; &nbsp; .gallery img:hover { transform: scale(1.05); }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; .memory { background:rgba(0,0,0,0.25); padding:20px; border-radius:15px; margin-bottom:20px; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; .heart-fall {</p>
+<p>&nbsp; &nbsp; &nbsp; position: fixed;</p>
+<p>&nbsp; &nbsp; &nbsp; top: -10px;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size: 20px;</p>
+<p>&nbsp; &nbsp; &nbsp; animation: fall linear forwards;</p>
+<p>&nbsp; &nbsp; &nbsp; pointer-events: none;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; @keyframes fall {</p>
+<p>&nbsp; &nbsp; &nbsp; to { transform: translateY(110vh); opacity: 0; }</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; button {</p>
+<p>&nbsp; &nbsp; &nbsp; padding: 15px 30px;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size: 1.1rem;</p>
+<p>&nbsp; &nbsp; &nbsp; border: none;</p>
+<p>&nbsp; &nbsp; &nbsp; border-radius: 30px;</p>
+<p>&nbsp; &nbsp; &nbsp; background: #ff2f6d;</p>
+<p>&nbsp; &nbsp; &nbsp; color: white;</p>
+<p>&nbsp; &nbsp; &nbsp; cursor: pointer;</p>
+<p>&nbsp; &nbsp; &nbsp; transition: transform 0.2s, ********** 0.2s;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; button:hover {</p>
+<p>&nbsp; &nbsp; &nbsp; transform: scale(1.05);</p>
+<p>&nbsp; &nbsp; &nbsp; background: #ff1b55;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; #lock input {</p>
+<p>&nbsp; &nbsp; &nbsp; padding:10px;</p>
+<p>&nbsp; &nbsp; &nbsp; border-radius:10px;</p>
+<p>&nbsp; &nbsp; &nbsp; border:none;</p>
+<p>&nbsp; &nbsp; &nbsp; width:100%;</p>
+<p>&nbsp; &nbsp; &nbsp; text-align:center;</p>
+<p>&nbsp; &nbsp; &nbsp; font-size:1.1rem;</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &lt;/style&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&nbsp; &lt;div id=&quot;lock&quot; style=&quot;position:fixed;inset:0;background:#ff5f8a;display:flex;align-items:center;justify-content:center;z-index:9999;&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;div style=&quot;background:rgba(255,255,255,0.2);padding:30px;border-radius:20px;max-width:320px;&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;h2&gt;قفل الحب 🔐&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;p&gt;اكتبي تاريخنا (يومشهرسنة)&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;input id=&quot;pin&quot; type=&quot;password&quot; placeholder=&quot;09052025&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;br&gt;&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;button onclick=&quot;unlock()&quot;&gt;افتحي يا موكتي ❤️&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;p id=&quot;error&quot; style=&quot;color:#fff;display:none;margin-top:10px;&quot;&gt;غلط يا قلبي 🥹&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;audio id=&quot;song&quot; loop&gt;</p>
+<p>&nbsp; &nbsp; &lt;source src=&quot;يا حلوتي.mp3&quot; type=&quot;audio/mpeg&quot;&gt;</p>
+<p>&nbsp; &lt;/audio&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;header&gt;</p>
+<p>&nbsp; &nbsp; &lt;h1&gt;إلى موكتي ❤️&lt;/h1&gt;</p>
+<p>&nbsp; &nbsp; &lt;p&gt;دي صفحتنا يا موكتي&hellip; كل لحظة حب جمعتنا&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;heart&quot;&gt;💖&lt;/div&gt;</p>
+<p>&nbsp; &lt;/header&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;section&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;كلام من قلبي&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; موكتي، وجودك في حياتي هو أحلى صدفة،</p>
+<p>&nbsp; &nbsp; &nbsp; وضحكتك هي الأمان، وكل يوم معاكي هو عيد حب جديد.</p>
+<p>&nbsp; &nbsp; &lt;/p&gt;</p>
+<p>&nbsp; &lt;/section&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;section&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;صورنا 📸&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;gallery&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;*** src=&quot;image1.jpg&quot; alt=&quot;صورة 1&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;img src=&quot;image2.jpg&quot; alt=&quot;صورة 2&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;img src=&quot;image3.jpg&quot; alt=&quot;صورة 3&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &lt;/section&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;section&gt;</p>
+<p>&nbsp; &nbsp; &lt;h2&gt;ذكرياتنا ✨&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;memory&quot; id=&quot;counter&quot;&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;button onclick=&quot;showMessage()&quot;&gt;اضغطي هنا يا موكتي 💕&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;timeline&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;*** class=&quot;memory&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;تاريخ مميز ❤️&lt;/strong&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;9 / 5 / 2025 &mdash; اليوم اللي بدأ فيه كل شيء بينا.&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;*** class=&quot;memory&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;أول مرة اتقابلنا&lt;/strong&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;اليوم اللي الدنيا ضحكتلنا.&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;div class=&quot;memory&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;أجمل خروجة&lt;/strong&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;ضحك، هزار، وحب مالوش نهاية.&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;div class=&quot;memory&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;أول عيد حب&lt;/strong&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;وأكيد مش الأخير ❤️&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &lt;/section&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;footer&gt;</p>
+<p>&nbsp; &nbsp; &lt;p&gt;بحبك يا موكتي أكتر من أي كلام 💕&lt;/p&gt;</p>
+<p>&nbsp; &lt;/footer&gt;</p>
+<p><br></p>
+<p>&nbsp; &lt;script&gt;</p>
+<p>&nbsp; &nbsp; const startDate = *** Date(&apos;2025-05-09T00:00:00&apos;);</p>
+<p>&nbsp; &nbsp; const counter = document.getElementById(&apos;counter&apos;);</p>
+<p><br></p>
+<p>&nbsp; &nbsp; function updateCounter() {</p>
+<p>&nbsp; &nbsp; &nbsp; const *** = *** Date();</p>
+<p>&nbsp; &nbsp; &nbsp; let **** = Math.floor((*** - startDate) / 1000);</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; const days = Math.floor(diff / 86400);</p>
+<p>&nbsp; &nbsp; &nbsp; diff %= 86400;</p>
+<p>&nbsp; &nbsp; &nbsp; const hours = Math.floor(diff / 3600);</p>
+<p>&nbsp; &nbsp; &nbsp; **** %= 3600;</p>
+<p>&nbsp; &nbsp; &nbsp; const ******* = Math.floor(diff / 60);</p>
+<p>&nbsp; &nbsp; &nbsp; const seconds = diff % 60;</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; counter.innerHTML = `</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;عدّى على حبنا ❤️&lt;/strong&gt;&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; ${days} يوم&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; ${hours} ساعة ${minutes} دقيقة ${seconds} ثانية&lt;br&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;small&gt;ومن يومها وأنا بحبك أكتر كل لحظة يا موكتي 💕&lt;/small&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; `;</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; setInterval(updateCounter, 1000);</p>
+<p>&nbsp; &nbsp; updateCounter();</p>
+<p><br></p>
+<p>&nbsp; &nbsp; function createHeart() {</p>
+<p>&nbsp; &nbsp; &nbsp; const heart = document.createElement(&apos;div&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; heart.className = &apos;heart-fall&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; heart.innerText = &apos;💖&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; heart.style.left = Math.random() * 100 + &apos;vw&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; heart.style.fontSize = (** + Math.random() * 20) + &apos;px&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; heart.style.***************** = (2 + Math.random() * 3) + &apos;s&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; document.body.appendChild(heart);</p>
+<p>&nbsp; &nbsp; &nbsp; setTimeout(() =&gt; heart.remove(), 5000);</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; setInterval(createHeart, 300);</p>
+<p><br></p>
+<p>&nbsp; &nbsp; function showMessage() {</p>
+<p>&nbsp; &nbsp; &nbsp; alert(&apos;موكتي ❤️\nمن 9/5/2025 وأنا قلبي كله ليكي\nبحبك قد الدنيا 💕&apos;);</p>
+<p>&nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; function unlock(){</p>
+<p>&nbsp; &nbsp; &nbsp; ***** pin = document.getElementById(&apos;pin&apos;).value;</p>
+<p>&nbsp; &nbsp; &nbsp; if(pin === &apos;09052025&apos;){</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;lock&apos;).style.******* = &apos;none&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; const song = document.getElementById(&apos;song&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; song.volume = 0.5;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; song.play();</p>
+<p>&nbsp; &nbsp; &nbsp; } else {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;error&apos;).style.******* = &apos;block&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; }</p>
+<p>&nbsp; &lt;/script&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
+<p><br></p>
+<div style="color: red">Word to HTML trial - please <a href="https://wordtohtml.net/site/payment">Go PRO</a> to get whole HTML.</div>
